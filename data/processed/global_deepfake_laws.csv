@@ -1,0 +1,21 @@
+region,law_id,name,status,stage,details,link,link_source,year
+European Union,law-eu-ai-act-reg-2024-1689-article-50,"EU AI Act (Reg. 2024/1689), Article 50",In force,in-force,Enacted 2024 · transparency rules from Aug 2026,https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng,EUR-Lex,2024
+European Union,law-denmark-copyright-act-digital-likeness,Denmark — Copyright Act (digital likeness),Proposed,proposed,2025,,,2025
+United States,law-take-it-down-act,TAKE IT DOWN Act,In force,in-force,Signed May 2025 · platform duties from May 2026,https://www.govinfo.gov/app/details/PLAW-119publ12,GovInfo,2025
+United States,law-defiance-act,DEFIANCE Act,Proposed,proposed,Passed Senate 2026,,,2026
+United States,law-california-texas-state,California & Texas (state),In force,in-force,2024-2026,,,2024
+France,law-loi-sren-2024,Loi SREN (2024),In force,in-force,Enacted 2024,https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049563368,Légifrance,2024
+Spain,law-draft-ai-labeling-law,Draft AI labeling law,Proposed,proposed,2025,,,2025
+United Kingdom,law-online-safety-act-2023,Online Safety Act 2023,In force,in-force,Enacted 2023,https://www.legislation.gov.uk/ukpga/2023/50,legislation.gov.uk,2023
+United Kingdom,law-data-use-and-access-act-2025-s-138,"Data (Use and Access) Act 2025, s.138",In force,in-force,Creation offense from Feb 2026,https://www.legislation.gov.uk/ukpga/2025/18/section/138,legislation.gov.uk,2026
+China,law-deep-synthesis-provisions,Deep Synthesis Provisions,In force,in-force,Jan 2023,https://www.cac.gov.cn/2022-12/11/c_1672221949354811.htm,Cyberspace Administration of China,2023
+China,law-ai-generated-content-labeling-measures-gb-45438-2025,AI-Generated Content Labeling Measures (GB 45438-2025),In force,in-force,Sept 2025,https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm,Cyberspace Administration of China,2025
+South Korea,law-ai-basic-act,AI Basic Act,In force,in-force,Jan 2026,https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%20%EB%B0%9C%EC%A0%84%EA%B3%BC%20%EC%8B%A0%EB%A2%B0%20%EA%B8%B0%EB%B0%98%20%EC%A1%B0%EC%84%B1%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B8%B0%EB%B3%B8%EB%B2%95,Korea Law Information Center,2026
+South Korea,law-sex-crime-law-deepfake-amendments,Sex-crime law (deepfake amendments),In force,in-force,Revised 2024,https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%84%B1%ED%8F%AD%EB%A0%A5%EB%B2%94%EC%A3%84%EC%9D%98%EC%B2%98%EB%B2%8C%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%A1%80%EB%B2%95,Korea Law Information Center,2024
+Japan,law-ai-promotion-act-ai-guidelines,AI Promotion Act + AI guidelines,In force,in-force,2024-2025,https://laws.e-gov.go.jp/law/507AC0000000053,e-Gov,2024
+Taiwan,law-criminal-code-sexual-privacy-amendments,Criminal Code & sexual-privacy amendments,In force,in-force,Enacted 2023,https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=C0000001,Taiwan Ministry of Justice,2023
+Brazil,law-superior-electoral-court-resolution-ai-bill-pl-2338,Superior Electoral Court resolution + AI Bill (PL 2338),In force,in-force,2024 (elections) · AI bill pending,https://www.tse.jus.br/legislacao/compilada/res/2024/resolucao-no-23-732-de-27-de-fevereiro-de-2024,TSE,2024
+India,law-it-rules-synthetically-generated-information,IT Rules — Synthetically Generated Information,In force,in-force,Draft Oct 2025 · final rules from Feb 2026,https://www.meity.gov.in/static/uploads/2026/02/550681ab908f8afb135b0ad42816a1c9.pdf,MeitY,2025
+Australia,law-criminal-code-amendment-deepfake-sexual-material-act-2024,Criminal Code Amendment (Deepfake Sexual Material) Act 2024,In force,in-force,Enacted 2024,https://www.legislation.gov.au/C2024A00078/asmade,Federal Register of Legislation,2024
+Singapore,law-elections-integrity-of-online-advertising-act-eliona,Elections (Integrity of Online Advertising) Act — ELIONA,In force,in-force,Passed Oct 2024,https://sso.agc.gov.sg/Acts-Supp/34-2024/,Singapore Statutes Online,2024
+Canada,law-bill-c-63-online-harms-act,Bill C-63 (Online Harms Act),Lapsed,lapsed,2025,,,2025

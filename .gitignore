@@ -1,0 +1,20 @@
+# Raw data: not published (third-party data and crawled pages; see README for how to reproduce)
+data/raw/
+
+# Full law table including Scam.ai's own descriptions (their text): kept locally only
+data/processed/*.xlsx
+
+# Jupyter and Python temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Excel lock files and OS files
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
