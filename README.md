@@ -55,7 +55,6 @@ This is consistent with the hypothesis. It is a descriptive analysis, not proof 
 4. **Compare growth** with both shares indexed to a base year (2020, with 2021 as a sensitivity check). Early years have very few incidents.
 5. **Add legislation** as timing context only (not tested as a cause).
 
-Full decision log: [`DATA_NOTES.md`](DATA_NOTES.md).
 
 ### Limitations
 
