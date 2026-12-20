@@ -43,7 +43,7 @@ This is consistent with the hypothesis. It is a descriptive analysis, not proof 
 | Source | What | How |
 |---|---|---|
 | [AI Incident Database (AIID)](https://incidentdatabase.ai/research/snapshots/) | 1,443 incidents dated 2016–2025 (snapshot of 7 Dec 2026) | Excel export |
-| [GDELT DOC 2.0 API](https://www.gdeltproject.org/) | Daily counts of news articles by keyword, plus total articles monitored, 2017–2025 | Open API |
+| [GDELT DOC 2.0 API](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/) | Daily counts of news articles by keyword, plus total articles monitored, 2017–2025 | Open API |
 | [Public Citizen](https://www.citizen.org/article/tracker-legislation-on-deepfakes-in-elections/) | US state laws on election deepfakes | Web crawling (robots.txt checked, crawl-delay respected) |
 | [Scam.ai regulation tracker](https://scam.ai/resources/regulation) | 20 deepfake laws worldwide, 2023 onward | Web crawling (vendor source; 3 entries verified against official texts) |
 
@@ -68,7 +68,6 @@ Full decision log: [`DATA_NOTES.md`](DATA_NOTES.md).
 ### Repository structure
 
 ```
-LICENSE                     MIT License (code)
 app.py                      Streamlit dashboard (English / Korean)
 requirements.txt            Python packages
 packages.txt                Korean font for the online dashboard
@@ -86,13 +85,6 @@ Raw data is not included. To reproduce: download the AIID Excel export (link abo
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
-### License and attribution
-
-- **Code** (`app.py`, notebook code): MIT License, see [`LICENSE`](LICENSE).
-- **Data derived from the AI Incident Database** (`data/processed/`): [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), the same license as the [AIID's incident data](https://incidentdatabase.ai/terms-of-use/). Source: AI Incident Database, Responsible AI Collaborative, snapshot of 7 Dec 2026.
-- **News data:** [The GDELT Project](https://www.gdeltproject.org/).
-- **Legislation data:** facts (law names, regions, statuses, years, links to official texts) collected from [Public Citizen](https://www.citizen.org/article/tracker-legislation-on-deepfakes-in-elections/) and [Scam.ai](https://scam.ai/resources/regulation). Their own descriptive text is not republished.
 
 ### Next steps (v2)
 
@@ -140,7 +132,7 @@ streamlit run app.py
 | 출처 | 내용 | 수집 방법 |
 |---|---|---|
 | [AI Incident Database (AIID)](https://incidentdatabase.ai/research/snapshots/) | 2016–2025년 사고 1,443건 (2026년 12월 7일 스냅샷) | 엑셀 내보내기 |
-| [GDELT DOC 2.0 API](https://www.gdeltproject.org/) | 키워드별 일일 뉴스 기사 수와 전체 수집 기사 수, 2017–2025년 | Open API |
+| [GDELT DOC 2.0 API](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/) | 키워드별 일일 뉴스 기사 수와 전체 수집 기사 수, 2017–2025년 | Open API |
 | [Public Citizen](https://www.citizen.org/article/tracker-legislation-on-deepfakes-in-elections/) | 미국 주(州)별 선거 딥페이크 법안 | 웹 크롤링 (robots.txt 확인, 요청 간격 준수) |
 | [Scam.ai 규제 추적 페이지](https://scam.ai/resources/regulation) | 세계 딥페이크 관련 법률 20건, 2023년 이후 | 웹 크롤링 (기업 운영 자료, 3건을 공식 원문과 대조 확인) |
 
@@ -152,7 +144,6 @@ streamlit run app.py
 4. **증가 속도 비교:** 두 비중을 기준 연도 = 100인 지수로 바꿔 비교합니다 (2020년 기준, 2021년 기준으로도 확인). 초기 연도는 사고 수가 매우 적습니다.
 5. **법률 데이터:** 시점 맥락으로만 활용합니다 (원인으로 검증하지 않음).
 
-모든 결정 사항과 점검 내용: [`DATA_NOTES.md`](DATA_NOTES.md#한국어)
 
 ### 한계
 
@@ -165,7 +156,6 @@ streamlit run app.py
 ### 폴더 구조
 
 ```
-LICENSE                     MIT 라이선스 (코드)
 app.py                      Streamlit 대시보드 (영어 / 한국어)
 requirements.txt            필요한 Python 패키지
 packages.txt                온라인 대시보드용 한글 글꼴
@@ -183,13 +173,6 @@ data/processed/             대시보드가 사용하는 최종 데이터
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
-### 라이선스와 출처 표시
-
-- **코드** (`app.py`, 노트북 코드): MIT 라이선스, [`LICENSE`](LICENSE) 참고.
-- **AI Incident Database에서 파생된 데이터** (`data/processed/`): 원본 [AIID 사고 데이터](https://incidentdatabase.ai/terms-of-use/)와 같은 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ko). 출처: AI Incident Database, Responsible AI Collaborative, 2026년 12월 7일 스냅샷.
-- **뉴스 데이터:** [The GDELT Project](https://www.gdeltproject.org/).
-- **법률 데이터:** [Public Citizen](https://www.citizen.org/article/tracker-legislation-on-deepfakes-in-elections/)과 [Scam.ai](https://scam.ai/resources/regulation)에서 수집한 사실 정보(법률 이름, 지역, 상태, 연도, 공식 원문 링크). 해당 사이트가 직접 작성한 설명문은 다시 게시하지 않았습니다.
 
 ### 다음 단계 (v2)
 
